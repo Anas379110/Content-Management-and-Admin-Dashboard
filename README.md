@@ -1,8 +1,7 @@
 # Admin Panel and Content Management System (CMS)
 **Feature-Rich Admin Panel & CMS Frontend** · Category: Frontend (Frontend)
 
-> This project is for a specific company/client, and the source code is not published.
-> Private client work — the source code is not public.
+> The source code is not published in this repository.
 
 ## Project Overview
 RBAC admin panel with advanced tables and a rich text editor.
